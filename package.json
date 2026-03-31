@@ -1,0 +1,52 @@
+{
+  "name": "5epreview",
+  "displayName": "5e Statblock Preview",
+  "description": "Preview .5e files as 5etools statblocks using the render demo.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": ">=1.70.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:5e",
+    "onFileSystem:5e"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "5e",
+        "aliases": [
+          "5e JSON"
+        ],
+        "extensions": [
+          ".5e"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "customEditors": [
+      {
+        "viewType": "5epreview.statblockPreview",
+        "displayName": "5e Statblock Preview",
+        "selector": [
+          {
+            "filenamePattern": "*.5e"
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "build": "cd lib/5etools && npm i && npm run build",
+    "package": "vsce package -o build/5epreview-0.0.1.vsix",
+    "install": "code --install-extension build/5epreview-0.0.1.vsix"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@vscode/test-electron": "^2.2.3",
+    "rollup": "^4.60.0"
+  }
+}

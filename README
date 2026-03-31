@@ -1,0 +1,24 @@
+# 5ePreview
+
+5etools has a [render demo tab](https://5e.tools/renderdemo.html) that lets users show jsons as statblocks. 5epreview's goal is to create a vscode extension that can preview a custom json filetype, `*.5e`, with that render view directly in vscode.
+
+Run:
+
+```
+git submodule update --init lib/5etools
+npm i && npm run build
+```
+
+then you can use `F5` to open a test vscode window for the extension. Open `data/test.json`
+
+# local install
+
+```
+nvm install 20
+nvm use 20
+npm install -g @vscode/vsce
+npm i
+npm run build
+npm run package
+npm run install
+```

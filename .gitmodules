@@ -1,0 +1,4 @@
+[submodule "lib/5etools"]
+	path = lib/5etools
+	url = https://github.com/5etools-mirror-3/5etools-src.git
+	branch = main

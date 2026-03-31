@@ -1,0 +1,243 @@
+{
+    "type": "statblockInline",
+    "dataType": "monster",
+    "data": {
+        "name": "Magician",
+        "source": "Homebrew",
+        "page": 1,
+        "size": [
+            "S"
+        ],
+        "type": "construct (modron)",
+        "alignment": [
+            "L",
+            "N"
+        ],
+        "ac": [
+            {
+                "ac": 20,
+                "from": [
+                    "armored casing",
+                    "{@item +1 shield|xdmg}",
+                    "{@item cloak of protection|xphb}"
+                ]
+            }
+        ],
+        "hp": {
+            "average": 34,
+            "formula": "3d8 + 1d6 + 12"
+        },
+        "speed": {
+            "walk": 30
+        },
+        "str": 8,
+        "dex": 16,
+        "con": 16,
+        "int": 19,
+        "wis": 10,
+        "cha": 8,
+        "save": {
+            "str": "+0",
+            "dex": "+4",
+            "con": "+6",
+            "int": "+7",
+            "wis": "+1",
+            "cha": "+0"
+        },
+        "skill": {
+            "arcana": "+6",
+            "investigation": "+6",
+            "perception": "+2",
+            "performance": "+1",
+            "sleight of hand": "+5"
+        },
+        "senses": [
+            "darkvision 60 ft."
+        ],
+        "passive": 12,
+        "resist": [
+            "poison"
+        ],
+        "languages": [
+            "Common",
+            "Modron",
+            "Sylvan"
+        ],
+        "cr": "4",
+        "gear": [
+            "goggles of night|xdmg",
+            "cloak of protection|xdmg",
+            "bag of holding|xdmg",
+            "net|xphb",
+            "shield|xphb",
+            "alchemist's supplies|phb",
+            "disguise kit|phb",
+            "smith's tools|phb",
+            "thieves' tools|phb",
+            "tinker's tools|phb",
+            "weaver's tools|phb"
+        ],
+        "trait": [
+            {
+                "name": "Built for Success (2/Day)",
+                "entries": [
+                    "I can add a {@dice d4} to one attack roll, ability check, or saving throw I make."
+                ]
+            },
+            {
+                "type": "entries",
+                "name": "Healing Machine",
+                "entries": [
+                    "If the {@spell mending} spell is cast on me, I can spend a Hit Die, roll it, and regain a number of hit points equal to the roll plus my Constitution modifier (minimum of 1 hit point).",
+                    "{@spell cure wounds}, {@spell healing word}, {@spell mass cure wounds}, {@spell mass healing word}, and {@spell spare the dying} affect me as if I weren't a construct."
+                ]
+            },
+            {
+                "name": "Mechanical Nature",
+                "entries": [
+                    "I have immunity to disease, and I have advantage on saving throws against being {@condition paralyzed} or {@condition poisoned}. I don't need to eat, drink, or breathe."
+                ]
+            },
+            {
+                "type": "entries",
+                "name": "Sentry's Rest",
+                "entries": [
+                    "When I take a long rest, I spend at least 6 hours in an inactive, motionless state, instead of sleeping. In this state, I appear inert, but I remain conscious."
+                ]
+            },
+            {
+                "name": "{@classFeature Arcane Recovery|Wizard||1} (Recharges after a Long Rest)",
+                "entries": [
+                    "I can recover 1 spell slot during a short rest. I can only recover spell slots of 1st level or lower."
+                ]
+            },
+            {
+                "name": "{@classFeature Infuse Item|Artificer|TCE|2} (Recharges after a Long Rest)",
+                "entries": [
+                    "I can infuse a nonmagical item with magic. I can only have 2 infused items at a time. I know the following infusions: {@optfeature enhanced weapon|tce}, {@optfeature enhanced defense|tce}, {@optfeature replicate magic item|tce} ({@item alchemy jug|xdmg}, {@item bag of holding|xdmg})."
+                ]
+            },
+            {
+                "name": "{@classFeature The Right Tool for the Job|Artificer|TCE|3}",
+                "entries": [
+                    "I can magically create one set of artisan's tools in my empty hand during a rest. The tools vanish when I use this feature again or if I die."
+                ]
+            }
+        ],
+        "spellcasting": [
+            {
+                "name": "Spellcasting ({@classFeature Spellcasting|artificer|tce|1||Artificer}, {@classFeature Spellcasting|wizard|xphb|1||Wizard})",
+                "type": "spellcasting",
+                "headerEntries": [
+                    "I am a 3rd-level Artificer and a 1st-level Wizard. My spellcasting ability is Intelligence (spell save {@dc 14}, {@hit 6} to hit with spell attacks). I have the following Artificer and Wizard spells prepared:"
+                ],
+                "spells": {
+                    "0": {
+                        "spells": [
+                            "{@spell booming blade|tce}",
+                            "{@spell green-flame blade|tce}",
+                            "{@spell guidance}",
+                            "{@spell minor illusion}",
+                            "{@spell prestidigitation}"
+                        ]
+                    },
+                    "1": {
+                        "slots": 4,
+                        "spells": [
+                            "{@spell catapult|xge}",
+                            "{@spell detect magic}{@sup R}",
+                            "{@spell disuise self}",
+                            "{@spell faerie fire}",
+                            "{@spell find familiar}{@sup R} ({@creature owl|xmm})",
+                            "{@spell fog cloud}",
+                            "{@spell goodberry}",
+                            "{@spell identify}{@sup R}",
+                            "{@spell magic missile}",
+                            "{@spell silent image}",
+                            "{@spell shield}",
+                            "{@spell silvery barbs|scc}",
+                            "{@spell sleep|phb}",
+                            "{@spell tasha's caustic brew|tce}",
+                            "{@spell thunderwave}"
+                        ]
+                    },
+                    "2": {
+                        "slots": 2,
+                        "spells": [
+                            "None"
+                        ]
+                    }
+                },
+                "ability": "int",
+                "footerEntries": [
+                    {
+                        "entries": [
+                            "{@sup R}ritual."
+                        ]
+                    }
+                ]
+            }
+        ],
+        "action": [
+            {
+                "name": "+1 Branding Iron",
+                "entries": [
+                    "{@atk mw} {@hit 6} to hit, reach 5 ft., one target. {@h}10 ({@damage 3d6 + 4}) fire damage, and the target is magically branded. I am {@condition invisible} to creatures branded in this way. The brand disappears after 24 hours, or it can be removed from a creature or object by any spell that ends a curse.",
+                    "If used with {@spell Booming Blade|tce}, the target becomes sheathed in booming energy until the start of my next turn. If the target willingly moves 5 feet or more before then, the target takes {@damage 1d8} thunder damage, and the spell ends.",
+                    "If used with {@spell Green-Flame Blade|tce}, another target within 5 ft. takes {@damage 4} fire damage."
+                ]
+            },
+            {
+                "name": "Conjure {@subclassFeature Eldritch Cannon|Artificer|TCE|Artillerist|TCE|3}",
+                "entries": [
+                    "I can conjure an eldritch that can be used as a spellcasting focus. I can only have one cannon at a time, and it lasts for 1 hour or until I dismiss it. Uses beyond the first require a spell slot."
+                ]
+            },
+            {
+                "name": "{@classFeature Magical Tinkering|Artificer|TCE|1} (Max 4 Effects)",
+                "entries": [
+                    "I've learned how to invest a spark of magic into mundane objects. To use this ability, I must have {@item thieves' tools|PHB} or {@item artisan's tools|PHB} in hand. I then touch a Tiny nonmagical object as an action and give it one of the following magical properties of my choice:",
+                    {
+                        "type": "list",
+                        "items": [
+                            "The object sheds bright light in a 5-foot radius and dim light for an additional 5 feet.",
+                            "Whenever tapped by a creature, the object emits a recorded message that can be heard up to 10 feet away. You utter the message when you bestow this property on the object, and the recording can be no more than 6 seconds long.",
+                            "The object continuously emits my choice of an odor or a nonverbal sound (wind, waves, chirping, or the like). The chosen phenomenon is perceivable up to 10 feet away.",
+                            "A static visual effect appears on one of the object's surfaces. This effect can be a picture, up to 25 words of text, lines and shapes, or a mixture of these elements, as you like."
+                        ]
+                    }
+                ]
+            }
+        ],
+        "bonus": [
+            {
+                "name": "Eldritch Cannon",
+                "entries": [
+                    "I can use my bonus action to command my eldritch cannon to move up to 15 feet and make one of the following attacks:",
+                    "{@object Eldritch Cannon, flamethrower|TCE|Flamethrower}. {@actSave dex} {@dc 14}, each creature in a 15-foot {@variantrule Cone [Area of Effect]|XPHB|Cone}. {@actSaveFail} 9 ({@damage 2d8}) Fire damage. {@actSaveSuccess} Half damage.",
+                    "{@object Eldritch Cannon, force ballista|TCE|Force Ballista}. {@atkr rs} {@hit 6}, reach 120 ft., one target. {@h}6 ({@damage 2d8}) force damage, and if the target is a creature, it is pushed up to 5 feet away from the cannon.",
+                    "{@object Eldritch Cannon, protector|TCE|Protector}. Each ally within 10 feet of the cannon gains {@dice 1d8 + 4} temporary hit points."
+                ]
+            }
+        ],
+        "environment": [
+            "urban"
+        ],
+        "actionTags": [
+            "Spellcasting"
+        ],
+        "damageTags": [
+            "S",
+            "P",
+            "B"
+        ],
+        "hasToken": false,
+        "hasFluff": true,
+        "fluff": {
+            "name": "Fluff",
+            "entries": [
+                "This is a test entry for the fluff section."
+            ]
+        }
+    }
+}

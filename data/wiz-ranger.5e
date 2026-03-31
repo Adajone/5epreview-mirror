@@ -1,0 +1,192 @@
+{
+    "type": "statblockInline",
+    "dataType": "monster",
+    "data": {
+        "name": "Name",
+        "source": "Homebrew",
+        "page": 1,
+        "size": [
+            "S"
+        ],
+        "type": "humanoid (human)",
+        "alignment": [
+            "N"
+        ],
+        "ac": [
+            {
+                "ac": 16,
+                "from": [
+                    "{@item scale mail|xphb}"
+                ]
+            },
+            {
+                "ac": 19,
+                "condition": "with {@item +1 shield|xdmg}",
+                "braces": true
+            }
+        ],
+        "hp": {
+            "average": 13,
+            "formula": "1d10 + 3"
+        },
+        "speed": {
+            "walk": 30
+        },
+        "initiative": {
+            "proficiency": 1
+        },
+        "str": 8,
+        "dex": 16,
+        "con": 16,
+        "int": 19,
+        "wis": 14,
+        "cha": 8,
+        "save": {
+            "str": "+1",
+            "dex": "+5"
+        },
+        "skill": {
+            "arcana": "+6",
+            "history": "+6",
+            "investigation": "+6",
+            "perception": "+4",
+            "sleight of hand": "+5",
+            "stealth": "+5"
+        },
+        "passive": 14,
+        "languages": [
+            "Common",
+            "Common Sign Language",
+            "Draconic",
+            "Istarian",
+            "Solamnic"
+        ],
+        "cr": "1",
+        "gear": [
+            "explorer's pack|xphb",
+            "Hand Crossbow|xphb",
+            "Heavy Crossbow|xphb",
+            "scale mail|xphb",
+            "Scimitar|xphb",
+            "shield|xphb",
+            "Shortsword|xphb",
+            "Warhammer|xphb"
+        ],
+        "trait": [
+            {
+                "name": "{@feat Alert}",
+                "entries": [
+                    "At the beginning of combat, I may swap Initiative with one willing ally as long as neither of us has the Incapacitated condition."
+                ]
+            },
+            {
+                "name": "{@classFeature Arcane Recovery|Wizard||1} (Recharges after a Long Rest)",
+                "entries": [
+                    "I can recover 1 spell slot during a short rest. I can only recover spell slots of 1st level or lower."
+                ]
+            },
+            {
+                "name": "{@classFeature Weapon Mastery|Ranger|xphb|1}",
+                "entries": [
+                    "I can use the mastery properties of two weapons and change which masteries after a long rest."
+                ]
+            }
+        ],
+        "spellcasting": [
+            {
+                "name": "Spellcasting ({@classFeature Spellcasting|ranger|xphb|1||Ranger}, {@classFeature Spellcasting|wizard|xphb|1||Wizard}, {@feat Initiate of High Sorcery|dsotdq})",
+                "type": "spellcasting",
+                "headerEntries": [
+                    "I am a 1st-level Ranger, a 1st-level Wizard, and an Initiate of High Sorcery (lunitari). My spellcasting ability is Intelligence (spell save {@dc 14}, {@hit 6} to hit with spell attacks). I have the following Ranger and Wizard spells prepared:"
+                ],
+                "daily": {
+                    "1e": [
+                        "{@spell feather fall}{@sup 1}",
+                        "{@spell longstrider}{@sup 1}"
+                    ],
+                    "2e": [
+                        "{@spell hunter's mark}{@sup 1}"
+                    ]
+                },
+                "spells": {
+                    "0": {
+                        "spells": [
+                            "{@spell elementalism|xphb}",
+                            "{@spell minor illusion}",
+                            "{@spell prestidigitation}",
+                            "{@spell true strike}"
+                        ]
+                    },
+                    "1": {
+                        "slots": 3,
+                        "spells": [
+                            "{@spell detect magic}",
+                            "{@spell find familiar} ({@creature deer|xmm}, {@creature giant fly|xdmg})",
+                            "{@spell fog cloud}",
+                            "{@spell goodberry}",
+                            "{@spell identify}",
+                            "{@spell magic missile}",
+                            "{@spell silent image}",
+                            "{@spell shield}"
+                        ]
+                    }
+                },
+                "ability": "int",
+                "footerEntries": [
+                    {
+                        "entries": [
+                            "{@sup 1}always prepared, can be cast with any spell slot."
+                        ]
+                    }
+                ]
+            }
+        ],
+        "action": [
+            {
+                "name": "Multiattack",
+                "entries": [
+                    "I can cast {@spell hunter's mark|xphb}, then cast {@spell true strike|xphb} with my shortsword ({@hit 6}, {@damage 2d6 + 4}), then make an attack with my scimitar ({@hit 5}, {@damage 2d6}). This uses my bonus action if I cast hunter's mark."
+                ]
+            },
+            {
+                "name": "{@spell True Strike|xphb}",
+                "entries": [
+                    "{@atkr m,rw} {@hit 6}, one target. Can replace the damage for radiant damage.",
+                    "{@item Hand Crossbow|xphb}. {@atk rw} range 30/120 ft. {@h}7 ({@damage 1d6 + 4}) piercing damage.",
+                    "{@item Heavy Crossbow|xphb}. {@atk rw} range 100/400 ft. {@h}11 ({@damage 1d10 + 4}) piercing damage.",
+                    "{@item Shortsword|xphb}. {@atk mw} reach 5 ft. {@h}8 ({@damage 1d6 + 4}) piercing damage.",
+                    "{@item Warhammer|xphb}. {@atk mw} reach 5 ft. {@h}9 ({@damage 1d8 + 4}) bludgeoning damage."
+                ]
+            }
+        ],
+        "bonus": [
+            {
+                "name": "{@itemProperty L|XPHB|Light} Offhand Weapon Attack",
+                "entries": [
+                    "After an attack with a light weapon, I can make an offhand attack with a light weapon as a bonus action (or without a bonus action using {@itemMastery Nick}). I can only use this feature once per turn.",
+                    "{@item Hand Crossbow|xphb}. {@atkr rw} {@hit 5}, range 30/120 ft., one target. {@h}4 ({@damage 1d6}) piercing damage.",
+                    "{@item Scimitar|xphb}. {@atkr mw} {@hit 5}, reach 5 ft., one target. {@h}4 ({@damage 1d6}) slashing damage."
+                ]
+            }
+        ],
+        "environment": [
+            "urban"
+        ],
+        "actionTags": [
+            "Spellcasting"
+        ],
+        "damageTags": [
+            "S",
+            "P",
+            "B"
+        ],
+        "hasToken": false,
+        "hasFluff": true,
+        "fluff": {
+            "name": "Fluff",
+            "entries": [
+                "This is a test entry for the fluff section."
+            ]
+        }
+    }
+}
